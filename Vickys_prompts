@@ -1,0 +1,16 @@
+read the steup.md
+follow the steps
+
+Subjects need to be tested
+
+use swagger once you start for testing
+
+after developing one prompt
+activate the venv
+run : alembic upgrade head
+
+then : uvicorn app.main:app --reload
+
+use erp_sis_pending_modules_prompts_and_flows.md
+
+for developing

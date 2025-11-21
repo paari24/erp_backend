@@ -27,3 +27,9 @@ dist/
 
 # Alembic
 alembic/versions/*.pyc
+
+# Claude Code
+.claude/
+
+# Personal folders
+Vickys_prompts

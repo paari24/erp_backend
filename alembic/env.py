@@ -9,6 +9,9 @@ from app.database import Base
 from app.models.user import User, user_roles
 from app.models.role import Role
 from app.models.institution import Institution
+from app.models.academic_year import AcademicYear, Term
+from app.models.class_section import Class, Section
+from app.models.subject import Subject, ClassSubject, SubjectTeacher
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.

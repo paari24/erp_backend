@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.config import settings
-from app.routes import auth, institutions
+from app.routes import auth, institutions, academic_years, classes, subjects
 from app.database import engine, Base
 
 # Create FastAPI app
@@ -24,6 +24,9 @@ app.add_middleware(
 # Include routers
 app.include_router(auth.router, prefix="/api/v1")
 app.include_router(institutions.router, prefix="/api/v1")
+app.include_router(academic_years.router, prefix="/api/v1")
+app.include_router(classes.router, prefix="/api/v1")
+app.include_router(subjects.router, prefix="/api/v1")
 
 @app.get("/")
 def root():
